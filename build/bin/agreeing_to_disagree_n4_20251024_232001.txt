@@ -1,0 +1,1097 @@
+COMPREHENSIVE AGREEING TO DISAGREE ANALYSIS
+Generated on: Fri Oct 24 23:20:01 2025
+Universe size: n=4 (N=16 events)
+Maximum relations to generate: 200
+Pipeline implementation: Steps 1-4 (including dilation analysis)
+Goal: Find K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] ≠ ∅
+
+1. CREDENCE RELATION GENERATION
+================================
+Successfully generated 200 admissible credence relations
+Each relation satisfies:
+- Monotonicity: p ⊆ q → p ⪯ q
+- Transitivity: p ⪯ q ∧ q ⪯ r → p ⪯ r
+- Non-triviality: Ω ⊀ ∅
+- Disjoint-union: p₁ ⪯ q₁ ∧ p₂ ⪯ q₂ ∧ p₁⊥p₂ ∧ q₁⊥q₂ → p₁∪p₂ ⪯ q₁∪q₂
+
+2. INFORMATION PARTITION GENERATION
+===================================
+Generated 15 information partitions
+Bell number Bell_4 = 15
+Each partition represents possible information structures for agents
+
+Complete list of information partitions:
+Partition 0: { {w1,w2,w3,w4} }
+Partition 1: { {w1,w2,w3}, {w4} }
+Partition 2: { {w1,w2,w4}, {w3} }
+Partition 3: { {w1,w2}, {w3,w4} }
+Partition 4: { {w1,w2}, {w3}, {w4} }
+Partition 5: { {w1,w3,w4}, {w2} }
+Partition 6: { {w1,w3}, {w2,w4} }
+Partition 7: { {w1,w3}, {w2}, {w4} }
+Partition 8: { {w1,w4}, {w2,w3} }
+Partition 9: { {w1}, {w2,w3,w4} }
+Partition 10: { {w1}, {w2,w3}, {w4} }
+Partition 11: { {w1,w4}, {w2}, {w3} }
+Partition 12: { {w1}, {w2,w4}, {w3} }
+Partition 13: { {w1}, {w2}, {w3,w4} }
+Partition 14: { {w1}, {w2}, {w3}, {w4} }
+
+3. AGREEING TO DISAGREE SEARCH
+==============================
+Search parameters:
+- Relations to test: 200
+- Distinct partition pairs: 105
+- Event pairs per combination: 256
+- Total combinations: 5376000
+
+Searching for non-empty intersections K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]...
+
+PROGRESS: 100000/5376000 tests completed, 0 examples found
+PROGRESS: 200000/5376000 tests completed, 0 examples found
+PROGRESS: 300000/5376000 tests completed, 0 examples found
+PROGRESS: 400000/5376000 tests completed, 0 examples found
+PROGRESS: 500000/5376000 tests completed, 0 examples found
+PROGRESS: 600000/5376000 tests completed, 0 examples found
+PROGRESS: 700000/5376000 tests completed, 0 examples found
+PROGRESS: 800000/5376000 tests completed, 0 examples found
+PROGRESS: 900000/5376000 tests completed, 0 examples found
+PROGRESS: 1000000/5376000 tests completed, 0 examples found
+PROGRESS: 1100000/5376000 tests completed, 0 examples found
+PROGRESS: 1200000/5376000 tests completed, 0 examples found
+PROGRESS: 1300000/5376000 tests completed, 0 examples found
+
+=======================================================================
+DETAILED EXAMPLE 1
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 50
+Partition indices: Agent 1 = 0, Agent 2 = 6
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w3}, {w2,w4} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 0 1 0 1 1 1 1 1 1 1 1 1
+ 2  0 0 1 1 1 1 1 1 0 0 1 1 1 1 1 1
+ 3  0 0 0 1 0 1 0 1 0 0 1 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 1 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 1400000/5376000 tests completed, 1 examples found
+
+=======================================================================
+DETAILED EXAMPLE 2
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 53
+Partition indices: Agent 1 = 0, Agent 2 = 6
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w3}, {w2,w4} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 2  0 0 1 1 1 1 1 1 0 0 1 1 1 1 1 1
+ 3  0 0 0 1 0 1 0 1 0 0 1 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 1 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 0 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 1500000/5376000 tests completed, 2 examples found
+PROGRESS: 1600000/5376000 tests completed, 2 examples found
+PROGRESS: 1700000/5376000 tests completed, 2 examples found
+PROGRESS: 1800000/5376000 tests completed, 2 examples found
+PROGRESS: 1900000/5376000 tests completed, 2 examples found
+PROGRESS: 2000000/5376000 tests completed, 2 examples found
+PROGRESS: 2100000/5376000 tests completed, 2 examples found
+PROGRESS: 2200000/5376000 tests completed, 2 examples found
+PROGRESS: 2300000/5376000 tests completed, 2 examples found
+
+=======================================================================
+DETAILED EXAMPLE 3
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 86
+Partition indices: Agent 1 = 0, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 0 1 1 1 1 1
+ 2  0 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+
+=======================================================================
+DETAILED EXAMPLE 4
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 86
+Partition indices: Agent 1 = 6, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w3}, {w2,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 0 1 1 1 1 1
+ 2  0 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 2400000/5376000 tests completed, 4 examples found
+
+=======================================================================
+DETAILED EXAMPLE 5
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 92
+Partition indices: Agent 1 = 0, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 2  0 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+
+=======================================================================
+DETAILED EXAMPLE 6
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 92
+Partition indices: Agent 1 = 6, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w3}, {w2,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 2  0 0 1 1 0 0 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 0 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 2500000/5376000 tests completed, 6 examples found
+PROGRESS: 2600000/5376000 tests completed, 6 examples found
+PROGRESS: 2700000/5376000 tests completed, 6 examples found
+PROGRESS: 2800000/5376000 tests completed, 6 examples found
+PROGRESS: 2900000/5376000 tests completed, 6 examples found
+PROGRESS: 3000000/5376000 tests completed, 6 examples found
+PROGRESS: 3100000/5376000 tests completed, 6 examples found
+PROGRESS: 3200000/5376000 tests completed, 6 examples found
+PROGRESS: 3300000/5376000 tests completed, 6 examples found
+PROGRESS: 3400000/5376000 tests completed, 6 examples found
+
+=======================================================================
+DETAILED EXAMPLE 7
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 128
+Partition indices: Agent 1 = 0, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 0 1 1 1 1 1
+ 2  0 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+
+=======================================================================
+DETAILED EXAMPLE 8
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 128
+Partition indices: Agent 1 = 6, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w3}, {w2,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 0 1 1 1 1 1
+ 2  0 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 3500000/5376000 tests completed, 8 examples found
+PROGRESS: 3600000/5376000 tests completed, 8 examples found
+
+=======================================================================
+DETAILED EXAMPLE 9
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 134
+Partition indices: Agent 1 = 0, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 2  0 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+
+=======================================================================
+DETAILED EXAMPLE 10
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 134
+Partition indices: Agent 1 = 6, Agent 2 = 8
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w3}, {w2,w4} }
+Agent 2 Information Partition I₂: { {w1,w4}, {w2,w3} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=5, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=6, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=10, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=9, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 2  0 0 1 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 0 1 1 0 1 0 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 0 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 1 0 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 1 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 0 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+--- PROGRESS UPDATE: Found 10 examples so far ---
+
+PROGRESS: 3700000/5376000 tests completed, 10 examples found
+PROGRESS: 3800000/5376000 tests completed, 10 examples found
+PROGRESS: 3900000/5376000 tests completed, 10 examples found
+PROGRESS: 4000000/5376000 tests completed, 10 examples found
+PROGRESS: 4100000/5376000 tests completed, 10 examples found
+PROGRESS: 4200000/5376000 tests completed, 10 examples found
+
+=======================================================================
+DETAILED EXAMPLE 11
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 158
+Partition indices: Agent 1 = 0, Agent 2 = 6
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w3}, {w2,w4} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 0 1 0 1 1 1 1 1 1 1 1 1
+ 2  0 0 1 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 1 0 1 0 0 1 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 1 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 0 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 0 1 0 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 4300000/5376000 tests completed, 11 examples found
+
+=======================================================================
+DETAILED EXAMPLE 12
+=======================================================================
+Universe: 4 worlds, 16 events (N = 2^4 = 16)
+Relation index: 161
+Partition indices: Agent 1 = 0, Agent 2 = 6
+Events: p = 3, q = 12
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0]: 15
+Dilation detected: YES
+
+AGENT INFORMATION PARTITIONS:
+Agent 1 Information Partition I₁: { {w1,w2,w3,w4} }
+Agent 2 Information Partition I₂: { {w1,w3}, {w2,w4} }
+
+EVENT ANALYSIS:
+Event p = {w1,w2} (binary: 3)
+Event q = {w3,w4} (binary: 12)
+
+AGREEING TO DISAGREE ANALYSIS:
+Intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] = {w1,w2,w3,w4}
+Interpretation:
+- There exists a world w in the intersection where:
+- Agent 1 believes p ⪯ q (agrees with global relation)
+- Agent 2 believes q ⪯ p (disagrees with global relation)
+- Both agents' beliefs are common knowledge
+- Yet they can rationally 'agree to disagree'
+
+DILATION ANALYSIS:
+🟡 DILATION DETECTED
+- At least one agent experiences dilation in this scenario
+- Global relation has ordering between p and q but local relation doesn't
+- This creates conditions where agents can rationally disagree
+
+Detailed dilation analysis per world:
+Global relation: Δ(p,q)=1, Δ(q,p)=0 (sum=1 ≠ 0)
+
+World w1:
+  Agent 1: I₁(w1)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w1)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w1
+
+World w2:
+  Agent 1: I₁(w2)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w2)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w2
+
+World w3:
+  Agent 1: I₁(w3)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w3)=5, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w3
+
+World w4:
+  Agent 1: I₁(w4)=15, Δ¹ᵂ(p,q)=1, Δ¹ᵂ(q,p)=0 (sum=1)
+  Agent 2: I₂(w4)=10, Δ²ᵂ(p,q)=0, Δ²ᵂ(q,p)=0 (sum=0)
+    → Agent 2 experiences DILATION at world w4
+
+CREDENCE RELATION MATRIX (Δ):
+Rows: q (premise), Columns: p (conclusion)
+Entry (q,p) = 1 means q ⪯ p (q is at most as credible as p)
+
+    0 1 2 3 4 5 6 7 8 9101112131415
+ 0  1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+ 1  0 1 0 1 0 1 1 1 1 1 1 1 1 1 1 1
+ 2  0 0 1 1 1 1 1 1 0 1 1 1 1 1 1 1
+ 3  0 0 0 1 0 1 0 1 0 0 1 1 1 1 1 1
+ 4  0 0 0 0 1 1 1 1 0 0 0 0 1 1 1 1
+ 5  0 0 0 0 0 1 0 1 0 0 0 0 1 1 1 1
+ 6  0 0 0 0 0 0 1 1 0 0 0 0 0 1 1 1
+ 7  0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 1
+ 8  0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1
+ 9  0 0 0 0 0 0 0 0 0 1 0 1 0 1 1 1
+10  0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1
+11  0 0 0 0 0 0 0 0 0 0 0 1 0 1 0 1
+12  0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1
+13  0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1
+14  0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1
+15  0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+
+PROGRESS: 4400000/5376000 tests completed, 12 examples found
+PROGRESS: 4500000/5376000 tests completed, 12 examples found
+PROGRESS: 4600000/5376000 tests completed, 12 examples found
+PROGRESS: 4700000/5376000 tests completed, 12 examples found
+PROGRESS: 4800000/5376000 tests completed, 12 examples found
+PROGRESS: 4900000/5376000 tests completed, 12 examples found
+PROGRESS: 5000000/5376000 tests completed, 12 examples found
+PROGRESS: 5100000/5376000 tests completed, 12 examples found
+PROGRESS: 5200000/5376000 tests completed, 12 examples found
+PROGRESS: 5300000/5376000 tests completed, 12 examples found
+
+=======================================================================
+FINAL SUMMARY
+=======================================================================
+
+COMPUTATIONAL STATISTICS:
+Universe size: n=4 (4 worlds, 16 events)
+Admissible credence relations found: 200 (max limit: 200)
+Information partitions generated: 15 (Bell_4 = 15)
+Total combinations tested: 5376000
+Test coverage: 100.00% of theoretical maximum
+
+RESULTS:
+Agreeing to disagree examples found: 12
+Examples with dilation: 12/12 (100.0%)
+Examples without dilation: 0/12 (0.0%)
+
+THEORETICAL IMPLICATIONS:
+🚨 COUNTEREXAMPLES TO NAIVE AUMANN THEOREM
+- Found 12 scenarios where agents can rationally agree to disagree
+- These challenge simple applications of Aumann's impossibility result
+- Suggests need for more nuanced understanding of common knowledge
+
+🟡 DILATION ANALYSIS:
+- 12/12 examples exhibit dilation (100.0%)
+- Dilation occurs when global credence relation orders events
+  but agents' local relations fail to provide consistent ordering
+- This suggests dilation may be a key mechanism enabling disagreement
+- Supports Conjecture 2 from pipeline.md about dilation's role
+
+RECOMMENDations FOR FURTHER ANALYSIS:
+1. Manual verification of each example above
+2. Theoretical analysis of common features
+3. Investigation of dilation patterns
+4. Extension to larger universe sizes
+5. Analysis of partition structure implications
+
+ALGORITHM VERIFICATION:
+All examples can be independently verified by:
+1. Checking credence relation satisfies all axioms
+2. Verifying information partition validity
+3. Computing determinant functions [Δᵢ(p,q)=r]
+4. Computing common knowledge operators K^∞
+5. Verifying intersection K^∞[Δ₁(p,q)=1] ∩ K^∞[Δ₂(p,q)=0] ≠ ∅
+6. Testing dilation condition for each world in intersection

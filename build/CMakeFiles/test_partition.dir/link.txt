@@ -1,0 +1,1 @@
+/usr/bin/clang -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_partition.dir/src/test_partition.c.o CMakeFiles/test_partition.dir/src/bitvec.c.o CMakeFiles/test_partition.dir/src/relation.c.o CMakeFiles/test_partition.dir/src/partition.c.o -o test_partition

@@ -1,0 +1,4 @@
+/Users/yanghao/Projects/Bittest/build/CMakeFiles/bit_test.dir
+/Users/yanghao/Projects/Bittest/build/CMakeFiles/test_agreeing_to_disagree.dir
+/Users/yanghao/Projects/Bittest/build/CMakeFiles/edit_cache.dir
+/Users/yanghao/Projects/Bittest/build/CMakeFiles/rebuild_cache.dir

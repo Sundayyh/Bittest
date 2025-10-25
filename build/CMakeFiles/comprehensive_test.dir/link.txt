@@ -1,0 +1,1 @@
+/usr/bin/clang -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/comprehensive_test.dir/src/main_comprehensive.c.o CMakeFiles/comprehensive_test.dir/src/bitvec.c.o CMakeFiles/comprehensive_test.dir/src/relation.c.o CMakeFiles/comprehensive_test.dir/src/partition.c.o -o bin/comprehensive_test

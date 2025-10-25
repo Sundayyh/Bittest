@@ -1,0 +1,754 @@
+=== ALL PARTITIONS FOR UNIVERSES n ∈ [1,5] ===
+Generated on: [Test Run]
+
+UNIVERSE: 1 worlds {w1}
+Number of events: N = 2^1 = 2
+Number of partitions: Bell_1 = 1
+
+All possible events:
+  Event 0: {∅} (event 0, binary: 0b0)
+  Event 1: {w1} (event 1, binary: 0b1)
+
+All partitions:
+
+Partition 1: { {w1} (event 1, binary: 0b1) }
+  Knowledge field K_1: {0, 1}
+  Information function I_1:
+    I_1(w1) = {w1} (event 1, binary: 0b1)
+
+===================================================
+
+UNIVERSE: 2 worlds {w1, w2}
+Number of events: N = 2^2 = 4
+Number of partitions: Bell_2 = 2
+
+All possible events:
+  Event 0: {∅} (event 0, binary: 0b00)
+  Event 1: {w1} (event 1, binary: 0b01)
+  Event 2: {w2} (event 2, binary: 0b10)
+  Event 3: {w1,w2} (event 3, binary: 0b11)
+
+All partitions:
+
+Partition 1: { {w1,w2} (event 3, binary: 0b11) }
+  Knowledge field K_1: {0, 3}
+  Information function I_1:
+    I_1(w1) = {w1,w2} (event 3, binary: 0b11)
+    I_1(w2) = {w1,w2} (event 3, binary: 0b11)
+
+Partition 2: { {w1} (event 1, binary: 0b01), {w2} (event 2, binary: 0b10) }
+  Knowledge field K_2: {0, 1, 2, 3}
+  Information function I_2:
+    I_2(w1) = {w1} (event 1, binary: 0b01)
+    I_2(w2) = {w2} (event 2, binary: 0b10)
+
+===================================================
+
+UNIVERSE: 3 worlds {w1, w2, w3}
+Number of events: N = 2^3 = 8
+Number of partitions: Bell_3 = 5
+
+All possible events:
+  Event 0: {∅} (event 0, binary: 0b000)
+  Event 1: {w1} (event 1, binary: 0b001)
+  Event 2: {w2} (event 2, binary: 0b010)
+  Event 3: {w1,w2} (event 3, binary: 0b011)
+  Event 4: {w3} (event 4, binary: 0b100)
+  Event 5: {w1,w3} (event 5, binary: 0b101)
+  Event 6: {w2,w3} (event 6, binary: 0b110)
+  Event 7: {w1,w2,w3} (event 7, binary: 0b111)
+
+All partitions:
+
+Partition 1: { {w1,w2,w3} (event 7, binary: 0b111) }
+  Knowledge field K_1: {0, 7}
+  Information function I_1:
+    I_1(w1) = {w1,w2,w3} (event 7, binary: 0b111)
+    I_1(w2) = {w1,w2,w3} (event 7, binary: 0b111)
+    I_1(w3) = {w1,w2,w3} (event 7, binary: 0b111)
+
+Partition 2: { {w1,w2} (event 3, binary: 0b011), {w3} (event 4, binary: 0b100) }
+  Knowledge field K_2: {0, 3, 4, 7}
+  Information function I_2:
+    I_2(w1) = {w1,w2} (event 3, binary: 0b011)
+    I_2(w2) = {w1,w2} (event 3, binary: 0b011)
+    I_2(w3) = {w3} (event 4, binary: 0b100)
+
+Partition 3: { {w1,w3} (event 5, binary: 0b101), {w2} (event 2, binary: 0b010) }
+  Knowledge field K_3: {0, 2, 5, 7}
+  Information function I_3:
+    I_3(w1) = {w1,w3} (event 5, binary: 0b101)
+    I_3(w2) = {w2} (event 2, binary: 0b010)
+    I_3(w3) = {w1,w3} (event 5, binary: 0b101)
+
+Partition 4: { {w1} (event 1, binary: 0b001), {w2,w3} (event 6, binary: 0b110) }
+  Knowledge field K_4: {0, 1, 6, 7}
+  Information function I_4:
+    I_4(w1) = {w1} (event 1, binary: 0b001)
+    I_4(w2) = {w2,w3} (event 6, binary: 0b110)
+    I_4(w3) = {w2,w3} (event 6, binary: 0b110)
+
+Partition 5: { {w1} (event 1, binary: 0b001), {w2} (event 2, binary: 0b010), {w3} (event 4, binary: 0b100) }
+  Knowledge field K_5: {0, 1, 2, 3, 4, 5, 6, 7}
+  Information function I_5:
+    I_5(w1) = {w1} (event 1, binary: 0b001)
+    I_5(w2) = {w2} (event 2, binary: 0b010)
+    I_5(w3) = {w3} (event 4, binary: 0b100)
+
+===================================================
+
+UNIVERSE: 4 worlds {w1, w2, w3, w4}
+Number of events: N = 2^4 = 16
+Number of partitions: Bell_4 = 15
+
+All possible events:
+  Event 0: {∅} (event 0, binary: 0b0000)
+  Event 1: {w1} (event 1, binary: 0b0001)
+  Event 2: {w2} (event 2, binary: 0b0010)
+  Event 3: {w1,w2} (event 3, binary: 0b0011)
+  Event 4: {w3} (event 4, binary: 0b0100)
+  Event 5: {w1,w3} (event 5, binary: 0b0101)
+  Event 6: {w2,w3} (event 6, binary: 0b0110)
+  Event 7: {w1,w2,w3} (event 7, binary: 0b0111)
+  Event 8: {w4} (event 8, binary: 0b1000)
+  Event 9: {w1,w4} (event 9, binary: 0b1001)
+  Event 10: {w2,w4} (event 10, binary: 0b1010)
+  Event 11: {w1,w2,w4} (event 11, binary: 0b1011)
+  Event 12: {w3,w4} (event 12, binary: 0b1100)
+  Event 13: {w1,w3,w4} (event 13, binary: 0b1101)
+  Event 14: {w2,w3,w4} (event 14, binary: 0b1110)
+  Event 15: {w1,w2,w3,w4} (event 15, binary: 0b1111)
+
+All partitions:
+
+Partition 1: { {w1,w2,w3,w4} (event 15, binary: 0b1111) }
+  Knowledge field K_1: {0, 15}
+  Information function I_1:
+    I_1(w1) = {w1,w2,w3,w4} (event 15, binary: 0b1111)
+    I_1(w2) = {w1,w2,w3,w4} (event 15, binary: 0b1111)
+    I_1(w3) = {w1,w2,w3,w4} (event 15, binary: 0b1111)
+    I_1(w4) = {w1,w2,w3,w4} (event 15, binary: 0b1111)
+
+Partition 2: { {w1,w2,w3} (event 7, binary: 0b0111), {w4} (event 8, binary: 0b1000) }
+  Knowledge field K_2: {0, 7, 8, 15}
+  Information function I_2:
+    I_2(w1) = {w1,w2,w3} (event 7, binary: 0b0111)
+    I_2(w2) = {w1,w2,w3} (event 7, binary: 0b0111)
+    I_2(w3) = {w1,w2,w3} (event 7, binary: 0b0111)
+    I_2(w4) = {w4} (event 8, binary: 0b1000)
+
+Partition 3: { {w1,w2,w4} (event 11, binary: 0b1011), {w3} (event 4, binary: 0b0100) }
+  Knowledge field K_3: {0, 4, 11, 15}
+  Information function I_3:
+    I_3(w1) = {w1,w2,w4} (event 11, binary: 0b1011)
+    I_3(w2) = {w1,w2,w4} (event 11, binary: 0b1011)
+    I_3(w3) = {w3} (event 4, binary: 0b0100)
+    I_3(w4) = {w1,w2,w4} (event 11, binary: 0b1011)
+
+Partition 4: { {w1,w2} (event 3, binary: 0b0011), {w3,w4} (event 12, binary: 0b1100) }
+  Knowledge field K_4: {0, 3, 12, 15}
+  Information function I_4:
+    I_4(w1) = {w1,w2} (event 3, binary: 0b0011)
+    I_4(w2) = {w1,w2} (event 3, binary: 0b0011)
+    I_4(w3) = {w3,w4} (event 12, binary: 0b1100)
+    I_4(w4) = {w3,w4} (event 12, binary: 0b1100)
+
+Partition 5: { {w1,w2} (event 3, binary: 0b0011), {w3} (event 4, binary: 0b0100), {w4} (event 8, binary: 0b1000) }
+  Knowledge field K_5: {0, 3, 4, 7, 8, 11, 12, 15}
+  Information function I_5:
+    I_5(w1) = {w1,w2} (event 3, binary: 0b0011)
+    I_5(w2) = {w1,w2} (event 3, binary: 0b0011)
+    I_5(w3) = {w3} (event 4, binary: 0b0100)
+    I_5(w4) = {w4} (event 8, binary: 0b1000)
+
+Partition 6: { {w1,w3,w4} (event 13, binary: 0b1101), {w2} (event 2, binary: 0b0010) }
+  Knowledge field K_6: {0, 2, 13, 15}
+  Information function I_6:
+    I_6(w1) = {w1,w3,w4} (event 13, binary: 0b1101)
+    I_6(w2) = {w2} (event 2, binary: 0b0010)
+    I_6(w3) = {w1,w3,w4} (event 13, binary: 0b1101)
+    I_6(w4) = {w1,w3,w4} (event 13, binary: 0b1101)
+
+Partition 7: { {w1,w3} (event 5, binary: 0b0101), {w2,w4} (event 10, binary: 0b1010) }
+  Knowledge field K_7: {0, 5, 10, 15}
+  Information function I_7:
+    I_7(w1) = {w1,w3} (event 5, binary: 0b0101)
+    I_7(w2) = {w2,w4} (event 10, binary: 0b1010)
+    I_7(w3) = {w1,w3} (event 5, binary: 0b0101)
+    I_7(w4) = {w2,w4} (event 10, binary: 0b1010)
+
+Partition 8: { {w1,w3} (event 5, binary: 0b0101), {w2} (event 2, binary: 0b0010), {w4} (event 8, binary: 0b1000) }
+  Knowledge field K_8: {0, 2, 5, 7, 8, 10, 13, 15}
+  Information function I_8:
+    I_8(w1) = {w1,w3} (event 5, binary: 0b0101)
+    I_8(w2) = {w2} (event 2, binary: 0b0010)
+    I_8(w3) = {w1,w3} (event 5, binary: 0b0101)
+    I_8(w4) = {w4} (event 8, binary: 0b1000)
+
+Partition 9: { {w1,w4} (event 9, binary: 0b1001), {w2,w3} (event 6, binary: 0b0110) }
+  Knowledge field K_9: {0, 6, 9, 15}
+  Information function I_9:
+    I_9(w1) = {w1,w4} (event 9, binary: 0b1001)
+    I_9(w2) = {w2,w3} (event 6, binary: 0b0110)
+    I_9(w3) = {w2,w3} (event 6, binary: 0b0110)
+    I_9(w4) = {w1,w4} (event 9, binary: 0b1001)
+
+Partition 10: { {w1} (event 1, binary: 0b0001), {w2,w3,w4} (event 14, binary: 0b1110) }
+  Knowledge field K_10: {0, 1, 14, 15}
+  Information function I_10:
+    I_10(w1) = {w1} (event 1, binary: 0b0001)
+    I_10(w2) = {w2,w3,w4} (event 14, binary: 0b1110)
+    I_10(w3) = {w2,w3,w4} (event 14, binary: 0b1110)
+    I_10(w4) = {w2,w3,w4} (event 14, binary: 0b1110)
+
+Partition 11: { {w1} (event 1, binary: 0b0001), {w2,w3} (event 6, binary: 0b0110), {w4} (event 8, binary: 0b1000) }
+  Knowledge field K_11: {0, 1, 6, 7, 8, 9, 14, 15}
+  Information function I_11:
+    I_11(w1) = {w1} (event 1, binary: 0b0001)
+    I_11(w2) = {w2,w3} (event 6, binary: 0b0110)
+    I_11(w3) = {w2,w3} (event 6, binary: 0b0110)
+    I_11(w4) = {w4} (event 8, binary: 0b1000)
+
+Partition 12: { {w1,w4} (event 9, binary: 0b1001), {w2} (event 2, binary: 0b0010), {w3} (event 4, binary: 0b0100) }
+  Knowledge field K_12: {0, 2, 4, 6, 9, 11, 13, 15}
+  Information function I_12:
+    I_12(w1) = {w1,w4} (event 9, binary: 0b1001)
+    I_12(w2) = {w2} (event 2, binary: 0b0010)
+    I_12(w3) = {w3} (event 4, binary: 0b0100)
+    I_12(w4) = {w1,w4} (event 9, binary: 0b1001)
+
+Partition 13: { {w1} (event 1, binary: 0b0001), {w2,w4} (event 10, binary: 0b1010), {w3} (event 4, binary: 0b0100) }
+  Knowledge field K_13: {0, 1, 4, 5, 10, 11, 14, 15}
+  Information function I_13:
+    I_13(w1) = {w1} (event 1, binary: 0b0001)
+    I_13(w2) = {w2,w4} (event 10, binary: 0b1010)
+    I_13(w3) = {w3} (event 4, binary: 0b0100)
+    I_13(w4) = {w2,w4} (event 10, binary: 0b1010)
+
+Partition 14: { {w1} (event 1, binary: 0b0001), {w2} (event 2, binary: 0b0010), {w3,w4} (event 12, binary: 0b1100) }
+  Knowledge field K_14: {0, 1, 2, 3, 12, 13, 14, 15}
+  Information function I_14:
+    I_14(w1) = {w1} (event 1, binary: 0b0001)
+    I_14(w2) = {w2} (event 2, binary: 0b0010)
+    I_14(w3) = {w3,w4} (event 12, binary: 0b1100)
+    I_14(w4) = {w3,w4} (event 12, binary: 0b1100)
+
+Partition 15: { {w1} (event 1, binary: 0b0001), {w2} (event 2, binary: 0b0010), {w3} (event 4, binary: 0b0100), {w4} (event 8, binary: 0b1000) }
+  Knowledge field K_15: {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15}
+  Information function I_15:
+    I_15(w1) = {w1} (event 1, binary: 0b0001)
+    I_15(w2) = {w2} (event 2, binary: 0b0010)
+    I_15(w3) = {w3} (event 4, binary: 0b0100)
+    I_15(w4) = {w4} (event 8, binary: 0b1000)
+
+===================================================
+
+UNIVERSE: 5 worlds {w1, w2, w3, w4, w5}
+Number of events: N = 2^5 = 32
+Number of partitions: Bell_5 = 52
+
+All possible events:
+  Event 0: {∅} (event 0, binary: 0b00000)
+  Event 1: {w1} (event 1, binary: 0b00001)
+  Event 2: {w2} (event 2, binary: 0b00010)
+  Event 3: {w1,w2} (event 3, binary: 0b00011)
+  Event 4: {w3} (event 4, binary: 0b00100)
+  Event 5: {w1,w3} (event 5, binary: 0b00101)
+  Event 6: {w2,w3} (event 6, binary: 0b00110)
+  Event 7: {w1,w2,w3} (event 7, binary: 0b00111)
+  Event 8: {w4} (event 8, binary: 0b01000)
+  Event 9: {w1,w4} (event 9, binary: 0b01001)
+  Event 10: {w2,w4} (event 10, binary: 0b01010)
+  Event 11: {w1,w2,w4} (event 11, binary: 0b01011)
+  Event 12: {w3,w4} (event 12, binary: 0b01100)
+  Event 13: {w1,w3,w4} (event 13, binary: 0b01101)
+  Event 14: {w2,w3,w4} (event 14, binary: 0b01110)
+  Event 15: {w1,w2,w3,w4} (event 15, binary: 0b01111)
+  Event 16: {w5} (event 16, binary: 0b10000)
+  Event 17: {w1,w5} (event 17, binary: 0b10001)
+  Event 18: {w2,w5} (event 18, binary: 0b10010)
+  Event 19: {w1,w2,w5} (event 19, binary: 0b10011)
+  Event 20: {w3,w5} (event 20, binary: 0b10100)
+  Event 21: {w1,w3,w5} (event 21, binary: 0b10101)
+  Event 22: {w2,w3,w5} (event 22, binary: 0b10110)
+  Event 23: {w1,w2,w3,w5} (event 23, binary: 0b10111)
+  Event 24: {w4,w5} (event 24, binary: 0b11000)
+  Event 25: {w1,w4,w5} (event 25, binary: 0b11001)
+  Event 26: {w2,w4,w5} (event 26, binary: 0b11010)
+  Event 27: {w1,w2,w4,w5} (event 27, binary: 0b11011)
+  Event 28: {w3,w4,w5} (event 28, binary: 0b11100)
+  Event 29: {w1,w3,w4,w5} (event 29, binary: 0b11101)
+  Event 30: {w2,w3,w4,w5} (event 30, binary: 0b11110)
+  Event 31: {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+
+All partitions:
+
+Partition 1: { {w1,w2,w3,w4,w5} (event 31, binary: 0b11111) }
+  Knowledge field K_1: {0, 31}
+  Information function I_1:
+    I_1(w1) = {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+    I_1(w2) = {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+    I_1(w3) = {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+    I_1(w4) = {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+    I_1(w5) = {w1,w2,w3,w4,w5} (event 31, binary: 0b11111)
+
+Partition 2: { {w1,w2,w3,w4} (event 15, binary: 0b01111), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_2: {0, 15, 16, 31}
+  Information function I_2:
+    I_2(w1) = {w1,w2,w3,w4} (event 15, binary: 0b01111)
+    I_2(w2) = {w1,w2,w3,w4} (event 15, binary: 0b01111)
+    I_2(w3) = {w1,w2,w3,w4} (event 15, binary: 0b01111)
+    I_2(w4) = {w1,w2,w3,w4} (event 15, binary: 0b01111)
+    I_2(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 3: { {w1,w2,w3,w5} (event 23, binary: 0b10111), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_3: {0, 8, 23, 31}
+  Information function I_3:
+    I_3(w1) = {w1,w2,w3,w5} (event 23, binary: 0b10111)
+    I_3(w2) = {w1,w2,w3,w5} (event 23, binary: 0b10111)
+    I_3(w3) = {w1,w2,w3,w5} (event 23, binary: 0b10111)
+    I_3(w4) = {w4} (event 8, binary: 0b01000)
+    I_3(w5) = {w1,w2,w3,w5} (event 23, binary: 0b10111)
+
+Partition 4: { {w1,w2,w3} (event 7, binary: 0b00111), {w4,w5} (event 24, binary: 0b11000) }
+  Knowledge field K_4: {0, 7, 24, 31}
+  Information function I_4:
+    I_4(w1) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_4(w2) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_4(w3) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_4(w4) = {w4,w5} (event 24, binary: 0b11000)
+    I_4(w5) = {w4,w5} (event 24, binary: 0b11000)
+
+Partition 5: { {w1,w2,w3} (event 7, binary: 0b00111), {w4} (event 8, binary: 0b01000), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_5: {0, 7, 8, 15, 16, 23, 24, 31}
+  Information function I_5:
+    I_5(w1) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_5(w2) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_5(w3) = {w1,w2,w3} (event 7, binary: 0b00111)
+    I_5(w4) = {w4} (event 8, binary: 0b01000)
+    I_5(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 6: { {w1,w2,w4,w5} (event 27, binary: 0b11011), {w3} (event 4, binary: 0b00100) }
+  Knowledge field K_6: {0, 4, 27, 31}
+  Information function I_6:
+    I_6(w1) = {w1,w2,w4,w5} (event 27, binary: 0b11011)
+    I_6(w2) = {w1,w2,w4,w5} (event 27, binary: 0b11011)
+    I_6(w3) = {w3} (event 4, binary: 0b00100)
+    I_6(w4) = {w1,w2,w4,w5} (event 27, binary: 0b11011)
+    I_6(w5) = {w1,w2,w4,w5} (event 27, binary: 0b11011)
+
+Partition 7: { {w1,w2,w4} (event 11, binary: 0b01011), {w3,w5} (event 20, binary: 0b10100) }
+  Knowledge field K_7: {0, 11, 20, 31}
+  Information function I_7:
+    I_7(w1) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_7(w2) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_7(w3) = {w3,w5} (event 20, binary: 0b10100)
+    I_7(w4) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_7(w5) = {w3,w5} (event 20, binary: 0b10100)
+
+Partition 8: { {w1,w2,w4} (event 11, binary: 0b01011), {w3} (event 4, binary: 0b00100), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_8: {0, 4, 11, 15, 16, 20, 27, 31}
+  Information function I_8:
+    I_8(w1) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_8(w2) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_8(w3) = {w3} (event 4, binary: 0b00100)
+    I_8(w4) = {w1,w2,w4} (event 11, binary: 0b01011)
+    I_8(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 9: { {w1,w2,w5} (event 19, binary: 0b10011), {w3,w4} (event 12, binary: 0b01100) }
+  Knowledge field K_9: {0, 12, 19, 31}
+  Information function I_9:
+    I_9(w1) = {w1,w2,w5} (event 19, binary: 0b10011)
+    I_9(w2) = {w1,w2,w5} (event 19, binary: 0b10011)
+    I_9(w3) = {w3,w4} (event 12, binary: 0b01100)
+    I_9(w4) = {w3,w4} (event 12, binary: 0b01100)
+    I_9(w5) = {w1,w2,w5} (event 19, binary: 0b10011)
+
+Partition 10: { {w1,w2} (event 3, binary: 0b00011), {w3,w4,w5} (event 28, binary: 0b11100) }
+  Knowledge field K_10: {0, 3, 28, 31}
+  Information function I_10:
+    I_10(w1) = {w1,w2} (event 3, binary: 0b00011)
+    I_10(w2) = {w1,w2} (event 3, binary: 0b00011)
+    I_10(w3) = {w3,w4,w5} (event 28, binary: 0b11100)
+    I_10(w4) = {w3,w4,w5} (event 28, binary: 0b11100)
+    I_10(w5) = {w3,w4,w5} (event 28, binary: 0b11100)
+
+Partition 11: { {w1,w2} (event 3, binary: 0b00011), {w3,w4} (event 12, binary: 0b01100), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_11: {0, 3, 12, 15, 16, 19, 28, 31}
+  Information function I_11:
+    I_11(w1) = {w1,w2} (event 3, binary: 0b00011)
+    I_11(w2) = {w1,w2} (event 3, binary: 0b00011)
+    I_11(w3) = {w3,w4} (event 12, binary: 0b01100)
+    I_11(w4) = {w3,w4} (event 12, binary: 0b01100)
+    I_11(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 12: { {w1,w2,w5} (event 19, binary: 0b10011), {w3} (event 4, binary: 0b00100), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_12: {0, 4, 8, 12, 19, 23, 27, 31}
+  Information function I_12:
+    I_12(w1) = {w1,w2,w5} (event 19, binary: 0b10011)
+    I_12(w2) = {w1,w2,w5} (event 19, binary: 0b10011)
+    I_12(w3) = {w3} (event 4, binary: 0b00100)
+    I_12(w4) = {w4} (event 8, binary: 0b01000)
+    I_12(w5) = {w1,w2,w5} (event 19, binary: 0b10011)
+
+Partition 13: { {w1,w2} (event 3, binary: 0b00011), {w3,w5} (event 20, binary: 0b10100), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_13: {0, 3, 8, 11, 20, 23, 28, 31}
+  Information function I_13:
+    I_13(w1) = {w1,w2} (event 3, binary: 0b00011)
+    I_13(w2) = {w1,w2} (event 3, binary: 0b00011)
+    I_13(w3) = {w3,w5} (event 20, binary: 0b10100)
+    I_13(w4) = {w4} (event 8, binary: 0b01000)
+    I_13(w5) = {w3,w5} (event 20, binary: 0b10100)
+
+Partition 14: { {w1,w2} (event 3, binary: 0b00011), {w3} (event 4, binary: 0b00100), {w4,w5} (event 24, binary: 0b11000) }
+  Knowledge field K_14: {0, 3, 4, 7, 24, 27, 28, 31}
+  Information function I_14:
+    I_14(w1) = {w1,w2} (event 3, binary: 0b00011)
+    I_14(w2) = {w1,w2} (event 3, binary: 0b00011)
+    I_14(w3) = {w3} (event 4, binary: 0b00100)
+    I_14(w4) = {w4,w5} (event 24, binary: 0b11000)
+    I_14(w5) = {w4,w5} (event 24, binary: 0b11000)
+
+Partition 15: { {w1,w2} (event 3, binary: 0b00011), {w3} (event 4, binary: 0b00100), {w4} (event 8, binary: 0b01000), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_15: {0, 3, 4, 7, 8, 11, 12, 15, 16, 19, 20, 23, 24, 27, 28, 31}
+  Information function I_15:
+    I_15(w1) = {w1,w2} (event 3, binary: 0b00011)
+    I_15(w2) = {w1,w2} (event 3, binary: 0b00011)
+    I_15(w3) = {w3} (event 4, binary: 0b00100)
+    I_15(w4) = {w4} (event 8, binary: 0b01000)
+    I_15(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 16: { {w1,w3,w4,w5} (event 29, binary: 0b11101), {w2} (event 2, binary: 0b00010) }
+  Knowledge field K_16: {0, 2, 29, 31}
+  Information function I_16:
+    I_16(w1) = {w1,w3,w4,w5} (event 29, binary: 0b11101)
+    I_16(w2) = {w2} (event 2, binary: 0b00010)
+    I_16(w3) = {w1,w3,w4,w5} (event 29, binary: 0b11101)
+    I_16(w4) = {w1,w3,w4,w5} (event 29, binary: 0b11101)
+    I_16(w5) = {w1,w3,w4,w5} (event 29, binary: 0b11101)
+
+Partition 17: { {w1,w3,w4} (event 13, binary: 0b01101), {w2,w5} (event 18, binary: 0b10010) }
+  Knowledge field K_17: {0, 13, 18, 31}
+  Information function I_17:
+    I_17(w1) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_17(w2) = {w2,w5} (event 18, binary: 0b10010)
+    I_17(w3) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_17(w4) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_17(w5) = {w2,w5} (event 18, binary: 0b10010)
+
+Partition 18: { {w1,w3,w4} (event 13, binary: 0b01101), {w2} (event 2, binary: 0b00010), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_18: {0, 2, 13, 15, 16, 18, 29, 31}
+  Information function I_18:
+    I_18(w1) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_18(w2) = {w2} (event 2, binary: 0b00010)
+    I_18(w3) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_18(w4) = {w1,w3,w4} (event 13, binary: 0b01101)
+    I_18(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 19: { {w1,w3,w5} (event 21, binary: 0b10101), {w2,w4} (event 10, binary: 0b01010) }
+  Knowledge field K_19: {0, 10, 21, 31}
+  Information function I_19:
+    I_19(w1) = {w1,w3,w5} (event 21, binary: 0b10101)
+    I_19(w2) = {w2,w4} (event 10, binary: 0b01010)
+    I_19(w3) = {w1,w3,w5} (event 21, binary: 0b10101)
+    I_19(w4) = {w2,w4} (event 10, binary: 0b01010)
+    I_19(w5) = {w1,w3,w5} (event 21, binary: 0b10101)
+
+Partition 20: { {w1,w3} (event 5, binary: 0b00101), {w2,w4,w5} (event 26, binary: 0b11010) }
+  Knowledge field K_20: {0, 5, 26, 31}
+  Information function I_20:
+    I_20(w1) = {w1,w3} (event 5, binary: 0b00101)
+    I_20(w2) = {w2,w4,w5} (event 26, binary: 0b11010)
+    I_20(w3) = {w1,w3} (event 5, binary: 0b00101)
+    I_20(w4) = {w2,w4,w5} (event 26, binary: 0b11010)
+    I_20(w5) = {w2,w4,w5} (event 26, binary: 0b11010)
+
+Partition 21: { {w1,w3} (event 5, binary: 0b00101), {w2,w4} (event 10, binary: 0b01010), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_21: {0, 5, 10, 15, 16, 21, 26, 31}
+  Information function I_21:
+    I_21(w1) = {w1,w3} (event 5, binary: 0b00101)
+    I_21(w2) = {w2,w4} (event 10, binary: 0b01010)
+    I_21(w3) = {w1,w3} (event 5, binary: 0b00101)
+    I_21(w4) = {w2,w4} (event 10, binary: 0b01010)
+    I_21(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 22: { {w1,w3,w5} (event 21, binary: 0b10101), {w2} (event 2, binary: 0b00010), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_22: {0, 2, 8, 10, 21, 23, 29, 31}
+  Information function I_22:
+    I_22(w1) = {w1,w3,w5} (event 21, binary: 0b10101)
+    I_22(w2) = {w2} (event 2, binary: 0b00010)
+    I_22(w3) = {w1,w3,w5} (event 21, binary: 0b10101)
+    I_22(w4) = {w4} (event 8, binary: 0b01000)
+    I_22(w5) = {w1,w3,w5} (event 21, binary: 0b10101)
+
+Partition 23: { {w1,w3} (event 5, binary: 0b00101), {w2,w5} (event 18, binary: 0b10010), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_23: {0, 5, 8, 13, 18, 23, 26, 31}
+  Information function I_23:
+    I_23(w1) = {w1,w3} (event 5, binary: 0b00101)
+    I_23(w2) = {w2,w5} (event 18, binary: 0b10010)
+    I_23(w3) = {w1,w3} (event 5, binary: 0b00101)
+    I_23(w4) = {w4} (event 8, binary: 0b01000)
+    I_23(w5) = {w2,w5} (event 18, binary: 0b10010)
+
+Partition 24: { {w1,w3} (event 5, binary: 0b00101), {w2} (event 2, binary: 0b00010), {w4,w5} (event 24, binary: 0b11000) }
+  Knowledge field K_24: {0, 2, 5, 7, 24, 26, 29, 31}
+  Information function I_24:
+    I_24(w1) = {w1,w3} (event 5, binary: 0b00101)
+    I_24(w2) = {w2} (event 2, binary: 0b00010)
+    I_24(w3) = {w1,w3} (event 5, binary: 0b00101)
+    I_24(w4) = {w4,w5} (event 24, binary: 0b11000)
+    I_24(w5) = {w4,w5} (event 24, binary: 0b11000)
+
+Partition 25: { {w1,w3} (event 5, binary: 0b00101), {w2} (event 2, binary: 0b00010), {w4} (event 8, binary: 0b01000), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_25: {0, 2, 5, 7, 8, 10, 13, 15, 16, 18, 21, 23, 24, 26, 29, 31}
+  Information function I_25:
+    I_25(w1) = {w1,w3} (event 5, binary: 0b00101)
+    I_25(w2) = {w2} (event 2, binary: 0b00010)
+    I_25(w3) = {w1,w3} (event 5, binary: 0b00101)
+    I_25(w4) = {w4} (event 8, binary: 0b01000)
+    I_25(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 26: { {w1,w4,w5} (event 25, binary: 0b11001), {w2,w3} (event 6, binary: 0b00110) }
+  Knowledge field K_26: {0, 6, 25, 31}
+  Information function I_26:
+    I_26(w1) = {w1,w4,w5} (event 25, binary: 0b11001)
+    I_26(w2) = {w2,w3} (event 6, binary: 0b00110)
+    I_26(w3) = {w2,w3} (event 6, binary: 0b00110)
+    I_26(w4) = {w1,w4,w5} (event 25, binary: 0b11001)
+    I_26(w5) = {w1,w4,w5} (event 25, binary: 0b11001)
+
+Partition 27: { {w1,w4} (event 9, binary: 0b01001), {w2,w3,w5} (event 22, binary: 0b10110) }
+  Knowledge field K_27: {0, 9, 22, 31}
+  Information function I_27:
+    I_27(w1) = {w1,w4} (event 9, binary: 0b01001)
+    I_27(w2) = {w2,w3,w5} (event 22, binary: 0b10110)
+    I_27(w3) = {w2,w3,w5} (event 22, binary: 0b10110)
+    I_27(w4) = {w1,w4} (event 9, binary: 0b01001)
+    I_27(w5) = {w2,w3,w5} (event 22, binary: 0b10110)
+
+Partition 28: { {w1,w4} (event 9, binary: 0b01001), {w2,w3} (event 6, binary: 0b00110), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_28: {0, 6, 9, 15, 16, 22, 25, 31}
+  Information function I_28:
+    I_28(w1) = {w1,w4} (event 9, binary: 0b01001)
+    I_28(w2) = {w2,w3} (event 6, binary: 0b00110)
+    I_28(w3) = {w2,w3} (event 6, binary: 0b00110)
+    I_28(w4) = {w1,w4} (event 9, binary: 0b01001)
+    I_28(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 29: { {w1,w5} (event 17, binary: 0b10001), {w2,w3,w4} (event 14, binary: 0b01110) }
+  Knowledge field K_29: {0, 14, 17, 31}
+  Information function I_29:
+    I_29(w1) = {w1,w5} (event 17, binary: 0b10001)
+    I_29(w2) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_29(w3) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_29(w4) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_29(w5) = {w1,w5} (event 17, binary: 0b10001)
+
+Partition 30: { {w1} (event 1, binary: 0b00001), {w2,w3,w4,w5} (event 30, binary: 0b11110) }
+  Knowledge field K_30: {0, 1, 30, 31}
+  Information function I_30:
+    I_30(w1) = {w1} (event 1, binary: 0b00001)
+    I_30(w2) = {w2,w3,w4,w5} (event 30, binary: 0b11110)
+    I_30(w3) = {w2,w3,w4,w5} (event 30, binary: 0b11110)
+    I_30(w4) = {w2,w3,w4,w5} (event 30, binary: 0b11110)
+    I_30(w5) = {w2,w3,w4,w5} (event 30, binary: 0b11110)
+
+Partition 31: { {w1} (event 1, binary: 0b00001), {w2,w3,w4} (event 14, binary: 0b01110), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_31: {0, 1, 14, 15, 16, 17, 30, 31}
+  Information function I_31:
+    I_31(w1) = {w1} (event 1, binary: 0b00001)
+    I_31(w2) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_31(w3) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_31(w4) = {w2,w3,w4} (event 14, binary: 0b01110)
+    I_31(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 32: { {w1,w5} (event 17, binary: 0b10001), {w2,w3} (event 6, binary: 0b00110), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_32: {0, 6, 8, 14, 17, 23, 25, 31}
+  Information function I_32:
+    I_32(w1) = {w1,w5} (event 17, binary: 0b10001)
+    I_32(w2) = {w2,w3} (event 6, binary: 0b00110)
+    I_32(w3) = {w2,w3} (event 6, binary: 0b00110)
+    I_32(w4) = {w4} (event 8, binary: 0b01000)
+    I_32(w5) = {w1,w5} (event 17, binary: 0b10001)
+
+Partition 33: { {w1} (event 1, binary: 0b00001), {w2,w3,w5} (event 22, binary: 0b10110), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_33: {0, 1, 8, 9, 22, 23, 30, 31}
+  Information function I_33:
+    I_33(w1) = {w1} (event 1, binary: 0b00001)
+    I_33(w2) = {w2,w3,w5} (event 22, binary: 0b10110)
+    I_33(w3) = {w2,w3,w5} (event 22, binary: 0b10110)
+    I_33(w4) = {w4} (event 8, binary: 0b01000)
+    I_33(w5) = {w2,w3,w5} (event 22, binary: 0b10110)
+
+Partition 34: { {w1} (event 1, binary: 0b00001), {w2,w3} (event 6, binary: 0b00110), {w4,w5} (event 24, binary: 0b11000) }
+  Knowledge field K_34: {0, 1, 6, 7, 24, 25, 30, 31}
+  Information function I_34:
+    I_34(w1) = {w1} (event 1, binary: 0b00001)
+    I_34(w2) = {w2,w3} (event 6, binary: 0b00110)
+    I_34(w3) = {w2,w3} (event 6, binary: 0b00110)
+    I_34(w4) = {w4,w5} (event 24, binary: 0b11000)
+    I_34(w5) = {w4,w5} (event 24, binary: 0b11000)
+
+Partition 35: { {w1} (event 1, binary: 0b00001), {w2,w3} (event 6, binary: 0b00110), {w4} (event 8, binary: 0b01000), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_35: {0, 1, 6, 7, 8, 9, 14, 15, 16, 17, 22, 23, 24, 25, 30, 31}
+  Information function I_35:
+    I_35(w1) = {w1} (event 1, binary: 0b00001)
+    I_35(w2) = {w2,w3} (event 6, binary: 0b00110)
+    I_35(w3) = {w2,w3} (event 6, binary: 0b00110)
+    I_35(w4) = {w4} (event 8, binary: 0b01000)
+    I_35(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 36: { {w1,w4,w5} (event 25, binary: 0b11001), {w2} (event 2, binary: 0b00010), {w3} (event 4, binary: 0b00100) }
+  Knowledge field K_36: {0, 2, 4, 6, 25, 27, 29, 31}
+  Information function I_36:
+    I_36(w1) = {w1,w4,w5} (event 25, binary: 0b11001)
+    I_36(w2) = {w2} (event 2, binary: 0b00010)
+    I_36(w3) = {w3} (event 4, binary: 0b00100)
+    I_36(w4) = {w1,w4,w5} (event 25, binary: 0b11001)
+    I_36(w5) = {w1,w4,w5} (event 25, binary: 0b11001)
+
+Partition 37: { {w1,w4} (event 9, binary: 0b01001), {w2,w5} (event 18, binary: 0b10010), {w3} (event 4, binary: 0b00100) }
+  Knowledge field K_37: {0, 4, 9, 13, 18, 22, 27, 31}
+  Information function I_37:
+    I_37(w1) = {w1,w4} (event 9, binary: 0b01001)
+    I_37(w2) = {w2,w5} (event 18, binary: 0b10010)
+    I_37(w3) = {w3} (event 4, binary: 0b00100)
+    I_37(w4) = {w1,w4} (event 9, binary: 0b01001)
+    I_37(w5) = {w2,w5} (event 18, binary: 0b10010)
+
+Partition 38: { {w1,w4} (event 9, binary: 0b01001), {w2} (event 2, binary: 0b00010), {w3,w5} (event 20, binary: 0b10100) }
+  Knowledge field K_38: {0, 2, 9, 11, 20, 22, 29, 31}
+  Information function I_38:
+    I_38(w1) = {w1,w4} (event 9, binary: 0b01001)
+    I_38(w2) = {w2} (event 2, binary: 0b00010)
+    I_38(w3) = {w3,w5} (event 20, binary: 0b10100)
+    I_38(w4) = {w1,w4} (event 9, binary: 0b01001)
+    I_38(w5) = {w3,w5} (event 20, binary: 0b10100)
+
+Partition 39: { {w1,w4} (event 9, binary: 0b01001), {w2} (event 2, binary: 0b00010), {w3} (event 4, binary: 0b00100), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_39: {0, 2, 4, 6, 9, 11, 13, 15, 16, 18, 20, 22, 25, 27, 29, 31}
+  Information function I_39:
+    I_39(w1) = {w1,w4} (event 9, binary: 0b01001)
+    I_39(w2) = {w2} (event 2, binary: 0b00010)
+    I_39(w3) = {w3} (event 4, binary: 0b00100)
+    I_39(w4) = {w1,w4} (event 9, binary: 0b01001)
+    I_39(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 40: { {w1,w5} (event 17, binary: 0b10001), {w2,w4} (event 10, binary: 0b01010), {w3} (event 4, binary: 0b00100) }
+  Knowledge field K_40: {0, 4, 10, 14, 17, 21, 27, 31}
+  Information function I_40:
+    I_40(w1) = {w1,w5} (event 17, binary: 0b10001)
+    I_40(w2) = {w2,w4} (event 10, binary: 0b01010)
+    I_40(w3) = {w3} (event 4, binary: 0b00100)
+    I_40(w4) = {w2,w4} (event 10, binary: 0b01010)
+    I_40(w5) = {w1,w5} (event 17, binary: 0b10001)
+
+Partition 41: { {w1} (event 1, binary: 0b00001), {w2,w4,w5} (event 26, binary: 0b11010), {w3} (event 4, binary: 0b00100) }
+  Knowledge field K_41: {0, 1, 4, 5, 26, 27, 30, 31}
+  Information function I_41:
+    I_41(w1) = {w1} (event 1, binary: 0b00001)
+    I_41(w2) = {w2,w4,w5} (event 26, binary: 0b11010)
+    I_41(w3) = {w3} (event 4, binary: 0b00100)
+    I_41(w4) = {w2,w4,w5} (event 26, binary: 0b11010)
+    I_41(w5) = {w2,w4,w5} (event 26, binary: 0b11010)
+
+Partition 42: { {w1} (event 1, binary: 0b00001), {w2,w4} (event 10, binary: 0b01010), {w3,w5} (event 20, binary: 0b10100) }
+  Knowledge field K_42: {0, 1, 10, 11, 20, 21, 30, 31}
+  Information function I_42:
+    I_42(w1) = {w1} (event 1, binary: 0b00001)
+    I_42(w2) = {w2,w4} (event 10, binary: 0b01010)
+    I_42(w3) = {w3,w5} (event 20, binary: 0b10100)
+    I_42(w4) = {w2,w4} (event 10, binary: 0b01010)
+    I_42(w5) = {w3,w5} (event 20, binary: 0b10100)
+
+Partition 43: { {w1} (event 1, binary: 0b00001), {w2,w4} (event 10, binary: 0b01010), {w3} (event 4, binary: 0b00100), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_43: {0, 1, 4, 5, 10, 11, 14, 15, 16, 17, 20, 21, 26, 27, 30, 31}
+  Information function I_43:
+    I_43(w1) = {w1} (event 1, binary: 0b00001)
+    I_43(w2) = {w2,w4} (event 10, binary: 0b01010)
+    I_43(w3) = {w3} (event 4, binary: 0b00100)
+    I_43(w4) = {w2,w4} (event 10, binary: 0b01010)
+    I_43(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 44: { {w1,w5} (event 17, binary: 0b10001), {w2} (event 2, binary: 0b00010), {w3,w4} (event 12, binary: 0b01100) }
+  Knowledge field K_44: {0, 2, 12, 14, 17, 19, 29, 31}
+  Information function I_44:
+    I_44(w1) = {w1,w5} (event 17, binary: 0b10001)
+    I_44(w2) = {w2} (event 2, binary: 0b00010)
+    I_44(w3) = {w3,w4} (event 12, binary: 0b01100)
+    I_44(w4) = {w3,w4} (event 12, binary: 0b01100)
+    I_44(w5) = {w1,w5} (event 17, binary: 0b10001)
+
+Partition 45: { {w1} (event 1, binary: 0b00001), {w2,w5} (event 18, binary: 0b10010), {w3,w4} (event 12, binary: 0b01100) }
+  Knowledge field K_45: {0, 1, 12, 13, 18, 19, 30, 31}
+  Information function I_45:
+    I_45(w1) = {w1} (event 1, binary: 0b00001)
+    I_45(w2) = {w2,w5} (event 18, binary: 0b10010)
+    I_45(w3) = {w3,w4} (event 12, binary: 0b01100)
+    I_45(w4) = {w3,w4} (event 12, binary: 0b01100)
+    I_45(w5) = {w2,w5} (event 18, binary: 0b10010)
+
+Partition 46: { {w1} (event 1, binary: 0b00001), {w2} (event 2, binary: 0b00010), {w3,w4,w5} (event 28, binary: 0b11100) }
+  Knowledge field K_46: {0, 1, 2, 3, 28, 29, 30, 31}
+  Information function I_46:
+    I_46(w1) = {w1} (event 1, binary: 0b00001)
+    I_46(w2) = {w2} (event 2, binary: 0b00010)
+    I_46(w3) = {w3,w4,w5} (event 28, binary: 0b11100)
+    I_46(w4) = {w3,w4,w5} (event 28, binary: 0b11100)
+    I_46(w5) = {w3,w4,w5} (event 28, binary: 0b11100)
+
+Partition 47: { {w1} (event 1, binary: 0b00001), {w2} (event 2, binary: 0b00010), {w3,w4} (event 12, binary: 0b01100), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_47: {0, 1, 2, 3, 12, 13, 14, 15, 16, 17, 18, 19, 28, 29, 30, 31}
+  Information function I_47:
+    I_47(w1) = {w1} (event 1, binary: 0b00001)
+    I_47(w2) = {w2} (event 2, binary: 0b00010)
+    I_47(w3) = {w3,w4} (event 12, binary: 0b01100)
+    I_47(w4) = {w3,w4} (event 12, binary: 0b01100)
+    I_47(w5) = {w5} (event 16, binary: 0b10000)
+
+Partition 48: { {w1,w5} (event 17, binary: 0b10001), {w2} (event 2, binary: 0b00010), {w3} (event 4, binary: 0b00100), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_48: {0, 2, 4, 6, 8, 10, 12, 14, 17, 19, 21, 23, 25, 27, 29, 31}
+  Information function I_48:
+    I_48(w1) = {w1,w5} (event 17, binary: 0b10001)
+    I_48(w2) = {w2} (event 2, binary: 0b00010)
+    I_48(w3) = {w3} (event 4, binary: 0b00100)
+    I_48(w4) = {w4} (event 8, binary: 0b01000)
+    I_48(w5) = {w1,w5} (event 17, binary: 0b10001)
+
+Partition 49: { {w1} (event 1, binary: 0b00001), {w2,w5} (event 18, binary: 0b10010), {w3} (event 4, binary: 0b00100), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_49: {0, 1, 4, 5, 8, 9, 12, 13, 18, 19, 22, 23, 26, 27, 30, 31}
+  Information function I_49:
+    I_49(w1) = {w1} (event 1, binary: 0b00001)
+    I_49(w2) = {w2,w5} (event 18, binary: 0b10010)
+    I_49(w3) = {w3} (event 4, binary: 0b00100)
+    I_49(w4) = {w4} (event 8, binary: 0b01000)
+    I_49(w5) = {w2,w5} (event 18, binary: 0b10010)
+
+Partition 50: { {w1} (event 1, binary: 0b00001), {w2} (event 2, binary: 0b00010), {w3,w5} (event 20, binary: 0b10100), {w4} (event 8, binary: 0b01000) }
+  Knowledge field K_50: {0, 1, 2, 3, 8, 9, 10, 11, 20, 21, 22, 23, 28, 29, 30, 31}
+  Information function I_50:
+    I_50(w1) = {w1} (event 1, binary: 0b00001)
+    I_50(w2) = {w2} (event 2, binary: 0b00010)
+    I_50(w3) = {w3,w5} (event 20, binary: 0b10100)
+    I_50(w4) = {w4} (event 8, binary: 0b01000)
+    I_50(w5) = {w3,w5} (event 20, binary: 0b10100)
+
+Partition 51: { {w1} (event 1, binary: 0b00001), {w2} (event 2, binary: 0b00010), {w3} (event 4, binary: 0b00100), {w4,w5} (event 24, binary: 0b11000) }
+  Knowledge field K_51: {0, 1, 2, 3, 4, 5, 6, 7, 24, 25, 26, 27, 28, 29, 30, 31}
+  Information function I_51:
+    I_51(w1) = {w1} (event 1, binary: 0b00001)
+    I_51(w2) = {w2} (event 2, binary: 0b00010)
+    I_51(w3) = {w3} (event 4, binary: 0b00100)
+    I_51(w4) = {w4,w5} (event 24, binary: 0b11000)
+    I_51(w5) = {w4,w5} (event 24, binary: 0b11000)
+
+Partition 52: { {w1} (event 1, binary: 0b00001), {w2} (event 2, binary: 0b00010), {w3} (event 4, binary: 0b00100), {w4} (event 8, binary: 0b01000), {w5} (event 16, binary: 0b10000) }
+  Knowledge field K_52: {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31}
+  Information function I_52:
+    I_52(w1) = {w1} (event 1, binary: 0b00001)
+    I_52(w2) = {w2} (event 2, binary: 0b00010)
+    I_52(w3) = {w3} (event 4, binary: 0b00100)
+    I_52(w4) = {w4} (event 8, binary: 0b01000)
+    I_52(w5) = {w5} (event 16, binary: 0b10000)
+==================================================
+

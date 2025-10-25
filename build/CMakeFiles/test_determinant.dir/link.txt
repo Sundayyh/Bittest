@@ -1,0 +1,1 @@
+/usr/bin/clang -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_determinant.dir/src/test_determinant.c.o CMakeFiles/test_determinant.dir/src/bitvec.c.o CMakeFiles/test_determinant.dir/src/relation.c.o CMakeFiles/test_determinant.dir/src/partition.c.o CMakeFiles/test_determinant.dir/src/algorithms.c.o -o test_determinant

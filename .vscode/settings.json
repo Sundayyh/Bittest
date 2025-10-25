@@ -1,0 +1,13 @@
+{
+    "cmake.sourceDirectory": "/Users/yanghao/Projects/Bittest",
+    "cSpell.words": [
+        "bitvec"
+    ],
+    "files.associations": {
+        "stdlib.h": "c",
+        "stdio.h": "c",
+        "bitvec.h": "c",
+        "string.h": "c",
+        "stdbool.h": "c"
+    }
+}

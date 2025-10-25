@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/bit_test.dir/src/main.c.o -c /Users/yanghao/Projects/Bittest/src/main.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/main.c",
+  "output": "CMakeFiles/bit_test.dir/src/main.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/bit_test.dir/src/bitvec.c.o -c /Users/yanghao/Projects/Bittest/src/bitvec.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/bitvec.c",
+  "output": "CMakeFiles/bit_test.dir/src/bitvec.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/bit_test.dir/src/relation.c.o -c /Users/yanghao/Projects/Bittest/src/relation.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/relation.c",
+  "output": "CMakeFiles/bit_test.dir/src/relation.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/bit_test.dir/src/partition.c.o -c /Users/yanghao/Projects/Bittest/src/partition.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/partition.c",
+  "output": "CMakeFiles/bit_test.dir/src/partition.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/bit_test.dir/src/algorithms.c.o -c /Users/yanghao/Projects/Bittest/src/algorithms.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/algorithms.c",
+  "output": "CMakeFiles/bit_test.dir/src/algorithms.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/test_agreeing_to_disagree.dir/src/test_agreeing_to_disagree.c.o -c /Users/yanghao/Projects/Bittest/src/test_agreeing_to_disagree.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/test_agreeing_to_disagree.c",
+  "output": "CMakeFiles/test_agreeing_to_disagree.dir/src/test_agreeing_to_disagree.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/test_agreeing_to_disagree.dir/src/bitvec.c.o -c /Users/yanghao/Projects/Bittest/src/bitvec.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/bitvec.c",
+  "output": "CMakeFiles/test_agreeing_to_disagree.dir/src/bitvec.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/test_agreeing_to_disagree.dir/src/relation.c.o -c /Users/yanghao/Projects/Bittest/src/relation.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/relation.c",
+  "output": "CMakeFiles/test_agreeing_to_disagree.dir/src/relation.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/test_agreeing_to_disagree.dir/src/partition.c.o -c /Users/yanghao/Projects/Bittest/src/partition.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/partition.c",
+  "output": "CMakeFiles/test_agreeing_to_disagree.dir/src/partition.c.o"
+},
+{
+  "directory": "/Users/yanghao/Projects/Bittest/build",
+  "command": "/usr/bin/clang  -I/Users/yanghao/Projects/Bittest/include -g -std=gnu99 -arch arm64 -o CMakeFiles/test_agreeing_to_disagree.dir/src/algorithms.c.o -c /Users/yanghao/Projects/Bittest/src/algorithms.c",
+  "file": "/Users/yanghao/Projects/Bittest/src/algorithms.c",
+  "output": "CMakeFiles/test_agreeing_to_disagree.dir/src/algorithms.c.o"
+}
+]

@@ -1,0 +1,1 @@
+/usr/bin/clang -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_algorithms.dir/src/test_algorithms.c.o CMakeFiles/test_algorithms.dir/src/bitvec.c.o CMakeFiles/test_algorithms.dir/src/relation.c.o CMakeFiles/test_algorithms.dir/src/partition.c.o CMakeFiles/test_algorithms.dir/src/algorithms.c.o -o bin/test_algorithms
