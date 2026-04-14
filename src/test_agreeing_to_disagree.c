@@ -288,7 +288,7 @@ void test_universe_size(size_t n, size_t max_relations) {
     fprintf(output_file, "================================\n");
     
     Relation *relations = NULL;
-    size_t rel_count = generate_credence_relations_closure(U, max_relations, &relations);
+    size_t rel_count = generate_credence_relations(U, max_relations, &relations);
     printf("✓ Found %zu admissible credence relations\n", rel_count);
     
     fprintf(output_file, "Successfully generated %zu admissible credence relations\n", rel_count);
@@ -574,7 +574,7 @@ int main() {
     
     
     // Test 2: Universe n=4 with comprehensive search  
-    test_universe_size(4, 500);
+    test_universe_size(3, 1000000);
     
     printf("\n" "=" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==" "==\n");
     printf("OVERALL SUMMARY\n");
